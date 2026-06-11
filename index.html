@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>AI Interior Designer</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <h1>Zenova Interior</h1>
+
+    <ul>
+      <li><a href="#home">Home</a></li><br>
+      <li><a href="#designs">Designs</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="home" class="hero">
+    <div class="hero-text">
+      <h2>Transform Your Room With AI</h2>
+      
+
+    <label>Prompt Here to Generate Interior Image</label>
+    <textarea
+        id="prompt"
+        placeholder="Example: Modern luxury bedroom with wooden flooring and warm lighting">
+      </textarea>
+
+      <button onclick="generateImage()">
+        Generate Design
+      </button>
+    </div>
+<br>
+    <div class="hero-image">
+      <img
+        id="outputImage"
+        src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200"
+      />
+    </div>
+  </section>
+  </section>
+
+  <!-- DESIGNS -->
+  <section id="designs" class="cards-section">
+    <h2>Interior Styles</h2>
+
+    <div class="cards">
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200">
+        <h3>Modern Bedroom</h3>
+        <p>Luxury interiors with warm lighting and modern furniture.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200">
+        <h3>Stylish Kitchen</h3>
+        <p>Minimal kitchen design with elegant cabinets and lights.</p>
+      </div>
+
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200">
+        <h3>Living Room</h3>
+        <p>Creative living room concepts with modern decorations.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="cards-section dark">
+
+    <h2>Our Services</h2>
+
+    <div class="cards">
+
+      <div class="service-card">
+        <h3>AI Design</h3>
+        <p>Generate beautiful room interiors instantly using AI-powered prompts and smart design suggestions.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Furniture Ideas</h3>
+        <p>Get modern furniture recommendations that perfectly match your room style and colors.</p>
+      </div>
+
+      <div class="service-card">
+        <h3>Color Planning</h3>
+        <p>Choose trending color palettes with AI suggestions for walls, furniture, and decorations.</p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section id="gallery" class="cards-section">
+
+    <h2>Design Gallery</h2>
+
+    <div class="gallery">
+
+      <img src="https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?q=80&w=1200">
+
+      <img src="https://images.unsplash.com/photo-1484154218962-a197022b5858?q=80&w=1200">
+
+      <img src="https://images.unsplash.com/photo-1494526585095-c41746248156?q=80&w=1200">
+
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTtxwOhY7wxCgCb93F09FPGSvZByB-FsQexZA&s">
+
+    </div>
+
+  </section>
+  
+  <script src="script.js"></script>
+<center>
+<section id="contact" class="contact-section">
+
+    <h1 class="contact-title">Contact Us</h1>
+
+    <div class="contact-container">
+
+        <!-- LEFT SIDE -->
+        <div class="contact-info">
+
+            <h2>Zenova Interior</h2>
+
+            <p>
+                We create modern AI-powered interior designs that transform
+                your dream home into reality with smart suggestions and elegant styles.
+            </p>
+
+            <div class="info-box">
+                <h3>Email</h3>
+                <p>raminishivani@gmail.com</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Phone</h3>
+                <p>9059476875</p>
+            </div>
+
+            <div class="info-box">
+                <h3>Location</h3>
+                <p>Hyderabad, India</p>
+            </div>
+
+            <div class="info-box">
+               
+            </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+        <div class="contact-form">
+
+            <form>
+
+              
+                <textarea rows="6" placeholder="Write Your feedback"></textarea>
+
+                <button type="submit">Send Message</button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+</center>
+</body>
+</html>
